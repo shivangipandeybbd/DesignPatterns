@@ -1,0 +1,27 @@
+The Strategy design pattern encapsulates a family of algorithms and makes them interchangeable.
+Clients can choose an algorithm from a group of algorithms while the program is running, without being dependent on the other clients.
+The Strategy design pattern is used in situations where a class has multiple behaviors or algorithms and the client needs to choose or switch between them dynamically
+
+Multiple Algorithms or Behaviors:
+When a class has multiple algorithms or behaviors that can be used interchangeably.
+Example: Sorting algorithms (e.g., bubble sort, merge sort) in a sorting class.
+2. Variations in Behavior:
+
+When the behavior of a class varies in different contexts, and you want to encapsulate each variation.
+Example: Payment strategies (e.g., credit card payment, PayPal) in a payment processing system.
+3. Avoiding Code Duplication:
+
+When you have code that performs similar operations with minor variations, and you want to avoid duplicating code.
+Example: Image processing with different compression strategies.
+4. Dynamic Behavior Selection:
+
+When you need to dynamically select an algorithm or behavior at runtime based on specific conditions.
+Example: A game character having different strategies for attacking, defending, and moving.
+5. Open/Closed Principle:
+
+When you want to follow the open/closed principle, allowing the system to be easily extended with new behaviors without modifying existing code.
+Example: Adding a new encryption algorithm without changing the existing encryption class.
+6. Testing Different Strategies:
+
+When you want to test different algorithms or behaviors without modifying the client code.
+Example: A search engine testing different indexing algorithms.
