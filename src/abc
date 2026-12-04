@@ -1,0 +1,23 @@
+CRPS-RISE Outcomes Registry (Built on HRS 5.0)
+What is the Product?
+CRPS-RISE Outcomes Registry is an observational research platform built on HRS 5.0 that collects long-term outcomes data from CRPS-1 patients after treatment.
+Key Capabilities & Problem It Solves
+Collects patient-reported data through online surveys every 3 months for up to 2 years.
+Supports US patients in English and Spanish.
+Provides email notifications and SMS reminders for DTP (Direct-to-Patient) participants.
+Tracks pain, sleep, overall health, treatments, and daily functioning over time.
+Addresses the lack of long-term treatment outcome data beyond clinical trials.
+Business Impact
+Generates real-world evidence to support clinical research and treatment decisions.
+Improves patient engagement and survey completion through multilingual support and automated communications.
+Helps optimize future CRPS-1 treatment strategies and patient care.
+Technology Stack
+Platform: HRS 5.0
+Backend: Java (Spring Boot)
+Frontend: React, JavaScript
+Database Versioning: Liquibase
+Containerization: Docker
+Authentication & Authorization: Auth0
+AI Tools Used
+Cursor – AI-assisted code analysis, refactoring, and development productivity.
+GitHub Copilot – AI-powered code suggestions, generation, and developer assistance.
